@@ -1,0 +1,50 @@
+server:
+  port: 8000
+
+spring:
+  profiles:
+    active: dev  #选择要激活的环境
+    include: feign #选择要包含的配置文件
+  cloud:
+    nacos:
+      server-addr: 127.0.0.1:8848
+      username: nacos      # 默认用户名
+      password: nacos      # 默认密码
+
+      config:
+        namespace: ${spring.profiles.active:public}  # 动态连上指定名称空间（默认位public）
+        import-check:
+          enabled: false #禁用导入检查
+
+  application:
+    name: service-order
+
+---
+spring:       #多文档模式动态加载指定的文件
+  config:
+    import:
+      - nacos:common.properties?group=order
+      - nacos:database.properties?group=order
+    activate:
+      on-profile: dev
+
+---
+spring:
+  config:
+    import:
+      - nacos:common.properties?group=order
+      - nacos:database.properties?group=order
+      - nacos:haha.properties?group=order
+    activate:
+      on-profile: test
+
+
+---
+spring:
+  config:
+    import:
+      - nacos:common.properties?group=order
+      - nacos:database.properties?group=order
+      - nacos:hehe.properties?group=order
+    activate:
+      on-profile: prod

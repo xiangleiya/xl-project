@@ -1,0 +1,12 @@
+spring:
+  cloud:
+    gateway:
+      routes:         #路由规则表
+        - id: order-route  #给路由起名
+          uri: lb://service-order   #要把请求转给哪里（负载均衡的转）
+          predicates:
+            - Path=/api/order/**    #什么时候转（访问路径是以此开头的请求）
+        - id: product-route
+          uri: lb://service-product
+          predicates:
+            - Path=/api/product/**

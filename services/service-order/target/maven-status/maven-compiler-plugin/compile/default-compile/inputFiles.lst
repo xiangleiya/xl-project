@@ -1,0 +1,11 @@
+E:\Workspaces\spring-cloud-alibaba\services\service-order\src\main\java\com\myself\config\OrderConfig.java
+E:\Workspaces\spring-cloud-alibaba\services\service-order\src\main\java\com\myself\properties\OrderProperties.java
+E:\Workspaces\spring-cloud-alibaba\services\service-order\src\main\java\com\myself\feign\WeatherFeignClient.java
+E:\Workspaces\spring-cloud-alibaba\services\service-order\src\main\java\com\myself\feign\fallback\ProductFeignClientFallback.java
+E:\Workspaces\spring-cloud-alibaba\services\service-order\src\main\java\com\myself\service\impl\OrderServiceImpl.java
+E:\Workspaces\spring-cloud-alibaba\services\service-order\src\main\java\com\myself\interceptor\XTokenRequestInterceptor.java
+E:\Workspaces\spring-cloud-alibaba\services\service-order\src\main\java\com\myself\controller\OrderController.java
+E:\Workspaces\spring-cloud-alibaba\services\service-order\src\main\java\com\myself\feign\ProductFeignClient.java
+E:\Workspaces\spring-cloud-alibaba\services\service-order\src\main\java\com\myself\service\OrderService.java
+E:\Workspaces\spring-cloud-alibaba\services\service-order\src\main\java\com\myself\OrderApplication.java
+E:\Workspaces\spring-cloud-alibaba\services\service-order\src\main\java\com\myself\exception\MyBlockExceptionHandler.java

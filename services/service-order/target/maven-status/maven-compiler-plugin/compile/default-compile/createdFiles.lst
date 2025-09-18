@@ -1,0 +1,10 @@
+com\myself\controller\OrderController.class
+com\myself\OrderApplication$1.class
+com\myself\feign\ProductFeignClient.class
+com\myself\feign\WeatherFeignClient.class
+com\myself\service\OrderService.class
+META-INF\spring-configuration-metadata.json
+com\myself\service\impl\OrderServiceImpl.class
+com\myself\OrderApplication.class
+com\myself\properties\OrderProperties.class
+com\myself\config\OrderConfig.class

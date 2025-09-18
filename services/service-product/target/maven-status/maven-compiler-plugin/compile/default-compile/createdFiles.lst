@@ -1,0 +1,5 @@
+com\myself\service\impl\ProductServiceImpl.class
+com\myself\service\ProductService.class
+com\myself\ProductApplication.class
+com\myself\config\ProductServiceConfig.class
+com\myself\controller\ProductController.class
